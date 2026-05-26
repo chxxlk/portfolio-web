@@ -1,0 +1,7 @@
+1. Setup project 󰗠
+2. Setup Tailwind 󰗠
+3. Setup font pixel󰗠
+4. Setup layout + navbar 󰗠
+5. Build Home Hero
+5. Build reusable pixel card
+6. Baru isi page lain

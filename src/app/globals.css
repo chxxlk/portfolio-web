@@ -1,0 +1,30 @@
+@import "tailwindcss";
+/*@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";*/
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: black;
+    color: white;
+
+    font-family: var(--font-cozette);
+
+    image-rendering: pixelated;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+::selection {
+    background: #ff79c6;
+    color: black;
+}
