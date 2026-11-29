@@ -1,5 +1,6 @@
 import SectionTitel from "@/components/ui/sectionTitle";
 import Container from "@/components/layout/container";
+import ProjectGrid from "@/components/projects/projectGrid";
 
 export default function ProjectsSection() {
   return (
@@ -9,7 +10,7 @@ export default function ProjectsSection() {
     >
       <Container>
         <SectionTitel subtitle="works" title="Projects" />
-        <p className="mt-8 text-zinc-400">Projects coming soon...</p>
+        <ProjectGrid />
       </Container>
     </section>
   );

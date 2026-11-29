@@ -1,5 +1,6 @@
 import SectionTitel from "@/components/ui/sectionTitle";
 import Container from "@/components/layout/container";
+import SkillGrid from "@/components/skills/skillGrid";
 
 export default function SkillsSection() {
   return (
@@ -9,7 +10,7 @@ export default function SkillsSection() {
     >
       <Container>
         <SectionTitel subtitle="toolkit" title="Skills" />
-        <p className="mt-8 text-zinc-400">Skills coming soon...</p>
+        <SkillGrid />
       </Container>
     </section>
   );

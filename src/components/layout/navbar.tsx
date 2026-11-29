@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
@@ -10,13 +10,6 @@ const navItems = [
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];
-
-function scrollToSection(id: string) {
-  const el = document.querySelector(id);
-  if (el) {
-    el.scrollIntoView({ behavior: "smooth" });
-  }
-}
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -43,14 +36,6 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
-  const handleClick = useCallback(
-    (href: string) => {
-      setOpen(false);
-      scrollToSection(href);
-    },
-    [],
-  );
-
   return (
     <header
       className="
@@ -65,8 +50,8 @@ export default function Navbar() {
     >
       <nav className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between py-4">
-          <button
-            onClick={() => scrollToSection("#home")}
+          <a
+            href="#home"
             className="
               text-xl
               font-black
@@ -77,7 +62,7 @@ export default function Navbar() {
             "
           >
             CHRIS.EXE
-          </button>
+          </a>
 
           <button
             onClick={() => setOpen(!open)}
@@ -100,8 +85,8 @@ export default function Navbar() {
 
               return (
                 <li key={item.href}>
-                  <button
-                    onClick={() => handleClick(item.href)}
+                  <a
+                    href={item.href}
                     className={`
                       cursor-pointer
                       border-2
@@ -120,7 +105,7 @@ export default function Navbar() {
                     `}
                   >
                     {item.label}
-                  </button>
+                  </a>
                 </li>
               );
             })}
@@ -144,8 +129,9 @@ export default function Navbar() {
 
               return (
                 <li key={item.href}>
-                  <button
-                    onClick={() => handleClick(item.href)}
+                  <a
+                    href={item.href}
+                    onClick={() => setOpen(false)}
                     className={`
                       block
                       w-full
@@ -165,7 +151,7 @@ export default function Navbar() {
                     `}
                   >
                     {item.label}
-                  </button>
+                  </a>
                 </li>
               );
             })}

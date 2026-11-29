@@ -11,7 +11,8 @@ const cozette = localFont({
 
 export const metadata: Metadata = {
   title: "Chris Portfolio",
-  description: "--font-cozette",
+  description:
+    "Chris is a full-stack developer building fast, pixel-perfect web experiences.",
 };
 
 export default function RootLayout({
